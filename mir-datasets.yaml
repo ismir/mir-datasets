@@ -1242,6 +1242,15 @@ MusAV:
   contents: 2092 excerpts (30s)
   audio: 'yes'
 
+MUSCIMA++:
+  url: https://ufal.mff.cuni.cz/muscima
+  metadata:
+    - handwritten music notation
+    - symbol classes and segmentation masks
+    - relationships between notation symbols
+  contents: 140 annotated CVC-MUSCIMA score images
+  audio: 'no'
+
 MUSDB18:
   url: https://sigsep.github.io/datasets/musdb.html
   metadata:
@@ -1365,6 +1374,16 @@ ODB:
   contents: 19 excerpts
   audio: 'yes'
 
+OLiMPiC:
+  url: https://hdl.handle.net/11234/1-5419
+  title: OLiMPiC 1.0 (OpenScore Lieder Linearized MusicXML Piano Corpus)
+  metadata:
+    - synthetic and scanned piano system images
+    - MusicXML and Linearized MusicXML (LMX)
+    - training, development and test splits
+  contents: 17,945 items including 1,438 development and 1,493 test systems in the scanned subset
+  audio: 'no'
+
 Onset_Leveau:
   url: http://www.tsi.telecom-paristech.fr/aao/en/2011/07/13/onset_leveau-a-database-for-onset-detection/
   metadata: onset times
@@ -1416,6 +1435,15 @@ Phonation:
     - phonation mode
   contents: 900 monophonic snippets
   audio: 'yes'
+
+PlayableNotes Sheet Music Scanner Benchmark:
+  url: https://playablenotes.com/sheet-music-scanner-benchmark
+  metadata:
+    - optical music recognition
+    - score images and MusicXML references: https://github.com/nmharmon8/sheet-music-scanner-benchmark
+    - system outputs and per-input evaluation results
+  contents: 17 scored inputs from 10 pieces, including 6 simulated photographs and a screenshot
+  audio: 'no'
 
 PlaylistDataset:
   url: http://www.cs.cornell.edu/~shuochen/lme/data_page.html
