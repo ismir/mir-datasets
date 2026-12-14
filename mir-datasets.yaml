@@ -289,6 +289,17 @@ covers80:
   contents: 80 song pairs
   audio: 'yes'
 
+CrateDropOpenRecordData:
+  url: https://huggingface.co/datasets/cratedrop/open-record-data
+  metadata:
+    - genres
+    - styles
+    - release years
+    - countries
+    - labels
+  contents: release counts by style, country, year, style-decade and label from the Discogs data dump (CSV, CC0)
+  audio: 'no'
+
 Cross-Composer:
   url: https://www.audiolabs-erlangen.de/resources/MIR/cross-comp
   metadata:
