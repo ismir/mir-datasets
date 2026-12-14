@@ -103,6 +103,16 @@ ATEPP:
   contents: 1742 performances (~1000 hours) by 49 pianists and covers 1580 movements by 25 composers
   audio: ''
 
+AudioToMIDISyntheticQAFixtures:
+  url: https://github.com/jy00040015/audio-to-midi-synthetic-fixtures
+  title: Synthetic Audio-to-MIDI QA Fixtures
+  metadata:
+    - exact MIDI note pitches
+    - note onsets and durations
+    - rests and overlapping notes
+    - mono audio at 44.1 and 48 kHz
+  contents: 12 generated WAV/MIDI pairs for repeatable transcription sanity checks
+  audio: 'yes'
 AudioSet:
   url: https://research.google.com/audioset/index.html
   metadata: 632 event classes
@@ -1871,3 +1881,4 @@ YousicianUkulele:
   metadata: evaluated notes and chords
   contents: 500000 exercises by 1000 users
   audio: 'no'
+
